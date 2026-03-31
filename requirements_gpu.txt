@@ -1,0 +1,6 @@
+h5py
+numpy
+scikit-learn
+tensorflow[and-cuda]
+opencv-python
+pyttsx3
